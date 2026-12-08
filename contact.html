@@ -1,0 +1,324 @@
+<!-- ============================================================
+     FILE: contact.html
+     PAGE: Contact
+     ============================================================ -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — DAKSH DIGITAL | Let's Build Something Big</title>
+  <meta name="description" content="Contact DAKSH DIGITAL — phone 9528095030, WhatsApp, or fill the form. Free consultation for website, marketing, branding, and more.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">DAKSH <span>KUMAR</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="daksh-digital.html">Daksh Digital</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="work.html">Work</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container fade-up">
+      <h1 class="page-title">Let's Build Something <span class="gold-text">Big</span></h1>
+      <p class="page-subtitle">Ready to grow your business with DAKSH DIGITAL? Reach out today — free consultation, no pressure.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT GRID -->
+  <section class="section" id="contact-main">
+    <div class="container">
+      <div class="contact-grid fade-up">
+
+        <!-- CONTACT INFO -->
+        <div class="contact-info">
+          <h3>Get In <span class="gold-text">Touch</span></h3>
+          <p class="contact-desc">Apne business ke liye website, marketing, branding, ya ads chahiye? Fill the form or reach out directly — main personally reply karta hoon.</p>
+
+          <div class="contact-detail">
+            <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+            <div class="contact-text">
+              <span class="contact-label">Phone / WhatsApp</span>
+              <a href="tel:9528095030">9528095030</a>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-icon"><i class="fas fa-link"></i></div>
+            <div class="contact-text">
+              <span class="contact-label">All Links</span>
+              <a href="https://linktr.ee/dakshdigital" target="_blank">linktr.ee/dakshdigital</a>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-icon"><i class="fas fa-location-dot"></i></div>
+            <div class="contact-text">
+              <span class="contact-label">Location</span>
+              <span class="contact-value">Meerut, Uttar Pradesh, India</span>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-icon"><i class="fas fa-clock"></i></div>
+            <div class="contact-text">
+              <span class="contact-label">Response Time</span>
+              <span class="contact-value">Usually within 2-4 hours</span>
+            </div>
+          </div>
+
+          <!-- WHATSAPP BUTTON -->
+          <a href="https://wa.me/919528095030?text=Hi%20Daksh!%20I%20want%20to%20discuss%20a%20project%20with%20DAKSH%20DIGITAL." 
+             target="_blank" 
+             class="whatsapp-btn">
+            <i class="fab fa-whatsapp"></i>
+            <span>Chat on WhatsApp</span>
+          </a>
+        </div>
+
+        <!-- CONTACT FORM -->
+        <div class="contact-form-box">
+          <h3>Send a <span class="gold-text">Message</span></h3>
+          <p class="form-desc">Fill the form below — main jaldi reply karunga.</p>
+
+          <form id="contactForm" class="contact-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your Name *</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number *</label>
+                <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" pattern="[0-9]{10}" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="service">Service Chahiye *</label>
+              <select id="service" name="service" required>
+                <option value="" disabled selected>Select a service</option>
+                <option value="Website Development">Website Development</option>
+                <option value="Social Media Management">Social Media Management</option>
+                <option value="SEO / AEO / GEO">SEO / AEO / GEO</option>
+                <option value="AI Content & Reels">AI Content &amp; Reels</option>
+                <option value="Logo & Branding">Logo &amp; Branding</option>
+                <option value="Meta Ads & Lead Generation">Meta Ads &amp; Lead Generation</option>
+                <option value="Custom Package">Custom Package (Combo)</option>
+                <option value="Other">Other / Not Sure</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="budget">Budget Range (Optional)</label>
+              <select id="budget" name="budget">
+                <option value="" disabled selected>Select budget range</option>
+                <option value="Under ₹5,000">Under ₹5,000</option>
+                <option value="₹5,000 - ₹10,000">₹5,000 – ₹10,000</option>
+                <option value="₹10,000 - ₹25,000">₹10,000 – ₹25,000</option>
+                <option value="₹25,000+">₹25,000+</option>
+                <option value="Not decided yet">Not decided yet</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Your Message *</label>
+              <textarea id="message" name="message" placeholder="Tell me about your project, business, and what you need..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary form-submit">
+              <i class="fas fa-paper-plane" style="margin-right:8px;"></i> Send Message
+            </button>
+
+            <p class="form-note"><i class="fas fa-lock" style="margin-right:6px;"></i> Your information is safe. No spam, ever.</p>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST BAR -->
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      <div class="trust-bar fade-up">
+        <div class="trust-item">
+          <i class="fas fa-bolt"></i>
+          <div>
+            <h4>Fast Reply</h4>
+            <p>Within 2-4 hours</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <i class="fas fa-shield-halved"></i>
+          <div>
+            <h4>100% Safe</h4>
+            <p>No spam, no calls</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <i class="fas fa-handshake"></i>
+          <div>
+            <h4>Free Consultation</h4>
+            <p>No pressure, no fees</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <i class="fas fa-star"></i>
+          <div>
+            <h4>Premium Quality</h4>
+            <p>Luxury agency feel</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" style="padding-top: 0;">
+    <div class="container">
+      <h2 class="section-title fade-up">Quick <span class="gold-text">FAQs</span></h2>
+      <p class="section-subtitle fade-up">Common questions — answered honestly.</p>
+      <div class="faq-grid fade-up">
+
+        <div class="faq-item">
+          <h4><i class="fas fa-question-circle"></i> How long does a website take?</h4>
+          <p>Usually 5-7 days for a premium multipage website. Simple landing pages can be done in 2-3 days.</p>
+        </div>
+
+        <div class="faq-item">
+          <h4><i class="fas fa-question-circle"></i> Do you work with small businesses?</h4>
+          <p>Absolutely. DAKSH DIGITAL is built for small businesses and young entrepreneurs — we start from zero, together.</p>
+        </div>
+
+        <div class="faq-item">
+          <h4><i class="fas fa-question-circle"></i> What if I don't like the design?</h4>
+          <p>We work with revisions. Your satisfaction matters — we'll keep refining until it feels right for your brand.</p>
+        </div>
+
+        <div class="faq-item">
+          <h4><i class="fas fa-question-circle"></i> Do you provide support after delivery?</h4>
+          <p>Yes, 100%. DAKSH DIGITAL offers 24/7 support — koi bhi problem ho, main available hoon.</p>
+        </div>
+
+        <div class="faq-item">
+          <h4><i class="fas fa-question-circle"></i> Can I pay in installments?</h4>
+          <p>For larger projects, we can discuss a flexible payment plan. Reach out to discuss your budget.</p>
+        </div>
+
+        <div class="faq-item">
+          <h4><i class="fas fa-question-circle"></i> Is the consultation really free?</h4>
+          <p>Yes — 100% free. We'll discuss your project, business goals, and I'll suggest the best approach. No commitment required.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="section cta-section" id="final-cta">
+    <div class="container">
+      <h2 class="section-title fade-up">Prefer to <span class="gold-text">Call?</span></h2>
+      <p class="section-subtitle fade-up">If you'd rather talk directly — call or WhatsApp anytime.</p>
+      <div class="center-btn fade-up">
+        <a href="tel:9528095030" class="btn btn-primary" style="font-size:1.1rem; padding:18px 48px;">
+          <i class="fas fa-phone-alt" style="margin-right:8px;"></i> Call: 9528095030
+        </a>
+        <a href="https://wa.me/919528095030" target="_blank" class="btn btn-outline" style="margin-left:12px; font-size:1.1rem; padding:18px 48px;">
+          <i class="fab fa-whatsapp" style="margin-right:8px;"></i> WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">DAKSH <span>DIGITAL</span></div>
+      <div class="footer-tagline">Your Vision. Our Digital Power.</div>
+      <div class="footer-links">
+        <a href="tel:9528095030"><i class="fas fa-phone-alt"></i> 9528095030</a>
+        <a href="https://linktr.ee/dakshdigital" target="_blank"><i class="fas fa-link"></i> linktr.ee/dakshdigital</a>
+        <a href="contact.html"><i class="fas fa-envelope"></i> Contact</a>
+      </div>
+      <div class="footer-copy">Made by Daksh Kumar | © 2026 DAKSH DIGITAL. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // Contact Form → WhatsApp integration
+    document.addEventListener('DOMContentLoaded', () => {
+      const form = document.getElementById('contactForm');
+      if (form) {
+        form.addEventListener('submit', (e) => {
+          e.preventDefault();
+
+          const name = document.getElementById('name').value.trim();
+          const phone = document.getElementById('phone').value.trim();
+          const service = document.getElementById('service').value;
+          const budget = document.getElementById('budget').value || 'Not specified';
+          const message = document.getElementById('message').value.trim();
+
+          // Validation
+          if (!name || !phone || !service || !message) {
+            alert('Please fill all required fields (*)');
+            return;
+          }
+
+          if (!/^[0-9]{10}$/.test(phone)) {
+            alert('Please enter a valid 10-digit phone number');
+            return;
+          }
+
+          // Build WhatsApp message
+          const whatsappMsg = `Hi Daksh! 👋
+
+*New Project Enquiry — DAKSH DIGITAL*
+
+*Name:* ${name}
+*Phone:* ${phone}
+*Service:* ${service}
+*Budget:* ${budget}
+
+*Message:*
+${message}
+
+— Sent from DAKSH DIGITAL website`;
+
+          const encoded = encodeURIComponent(whatsappMsg);
+          const whatsappURL = `https://wa.me/919528095030?text=${encoded}`;
+
+          // Show success + redirect
+          const submitBtn = form.querySelector('.form-submit');
+          const originalText = submitBtn.innerHTML;
+          submitBtn.innerHTML = '<i class="fas fa-check" style="margin-right:8px;"></i> Opening WhatsApp...';
+          submitBtn.disabled = true;
+
+          setTimeout(() => {
+            window.open(whatsappURL, '_blank');
+            form.reset();
+            submitBtn.innerHTML = originalText;
+            submitBtn.disabled = false;
+          }, 600);
+        });
+      }
+    });
+  </script>
+</body>
+</html>
